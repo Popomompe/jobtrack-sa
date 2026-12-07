@@ -1,22 +1,33 @@
-# JobTrack SA
+<img width="1919" height="925" alt="Screenshot 2026-12-07 223816" src="https://github.com/user-attachments/assets/406a8d6e-7d0a-4efe-8ce3-5259027dd298" /># 💼 JobTrack SA — Job Application & Interview Tracker
 
-A simple job application and interview tracker for South African job seekers. Pure HTML, CSS and JavaScript. No install, no build, no server.
+🔗 **Live Website:** [https://popomompe.github.io/jobtrack-sa/](https://popomompe.github.io/jobtrack-sa/)
 
-## Files
-- `index.html` – the page structure (cards, search bar, add/edit form).
-- `styles.css` – the look: dark/light themes and mobile-friendly layout.
-- `script.js` – all the logic: saving data, alerts, search, filter, CSV export.
-- `README.md` – this guide.
+Applying for jobs across dozens of portals and emails gets confusing fast—it is easy to lose track of where you applied or forget to follow up. I built **JobTrack SA** to give South African job seekers one clean dashboard to manage every application from start to offer.
 
-## Run it
-Double-click `index.html`. It opens in your browser. Sample SA IT jobs load the first time.
+---
 
-## Host on GitHub Pages
-1. Create a GitHub repo and upload the 4 files to the root.
-2. Go to Settings → Pages → Deploy from branch → `main` / root → Save.
-3. Open the link GitHub gives you (usually `https://yourname.github.io/repo-name/`).
+## ✨ What It Does
+- 📊 **Live Job Search Analytics:** Automatically calculates total applications, scheduled interviews, offers, pending follow-ups, and your **response rate (%)**.
+- ⚠️ **Smart Follow-Up Alerts:** Highlights cards in amber when a follow-up is due today and red when it is overdue—so no opportunity slips through the cracks.
+- 🔍 **Instant Search & Status Filtering:** Search by company, role, location, or notes, and filter by `Applied`, `Assessment`, `Interview`, `Offer`, or `Rejected`.
+- 📥 **1-Click CSV Export:** Download your entire application history into Excel anytime.
+- 🌓 **Dark & Light Mode:** Saves your theme and all applications locally in your browser (`localStorage`).
 
-## Notes
-- Data is saved in your browser (localStorage) on that device only. To start fresh, clear the site data for the page.
-- Follow-up alerts apply to applications that are not Offer or Rejected.
-- Response Rate = applications that moved past "Applied" ÷ total applications.
+---
+
+## 📸 Screenshots
+<img width="1919" height="925" alt="Screenshot 2026-12-07 223816" src="https://github.com/user-attachments/assets/28361cdc-3958-4d64-ad39-001a408231a0" />
+<img width="1919" height="914" alt="Screenshot 2026-12-07 223856" src="https://github.com/user-attachments/assets/ebf2efb9-16c7-4e2e-adf7-d85468079145" />
+<img width="1919" height="920" alt="Screenshot 2026-12-07 224028" src="https://github.com/user-attachments/assets/13bfdeee-3d2c-43c9-a855-38ee98eb89d1" />
+
+
+---
+
+## 🧰 Built With
+- HTML5, CSS3 (Grid, Flexbox, CSS Variables), Vanilla JavaScript (ES6+), Browser `localStorage`
+
+---
+
+## 🚀 Run Locally
+1. Download or clone this repository.
+2. Double-click `index.html` to open it in any browser.
